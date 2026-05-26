@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/loder_bg"
+    tools:context=".Fragments.User_Fragment">
+
+    <RelativeLayout
+        android:id="@+id/user_data"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="@drawable/outline_bg"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="10dp">
+
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/u_profile"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            app:civ_border_color="@color/maincolor"
+            app:civ_border_width="2dp"
+            android:src="@drawable/boy"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="15dp"/>
+
+
+        <TextView
+            android:id="@+id/user_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="@color/white"
+            android:textSize="18dp"
+            android:layout_toRightOf="@id/u_profile"
+            android:layout_marginLeft="10dp"
+            android:textStyle="bold"
+            android:layout_marginTop="7dp"
+            android:layout_marginRight="10dp"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:layout_alignTop="@id/u_profile"/>
+
+        <TextView
+            android:id="@+id/user_email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="@color/white"
+            android:textSize="15dp"
+            android:layout_toRightOf="@id/u_profile"
+            android:gravity="center_vertical"
+            android:layout_marginLeft="10dp"
+            android:layout_below="@+id/user_name"
+            android:layout_marginRight="10dp"
+            android:singleLine="true"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"/>
+
+        <TextView
+            android:id="@+id/user_reffer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="@color/white"
+            android:textSize="15dp"
+            android:layout_toRightOf="@id/u_profile"
+            android:gravity="center_vertical"
+            android:layout_marginLeft="10dp"
+            android:layout_below="@+id/user_email"
+            android:layout_marginRight="10dp"
+            android:singleLine="true"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"/>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/top_corner_bg"
+        android:layout_below="@id/user_data"
+        android:layout_marginTop="20dp">
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/user_recycler"
+        android:layout_marginTop="10dp"/>
+
+    </RelativeLayout>
+
+</RelativeLayout>

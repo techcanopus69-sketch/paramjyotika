@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "946171703153",
+    "project_id": "paramjyotika-9aa14",
+    "storage_bucket": "paramjyotika-9aa14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:946171703153:android:f48d846c94b9a5db1bd0d0",
+        "android_client_info": {
+          "package_name": "com.astro.paramjyotika"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo_MkF4hWFPL5mNwfFwxNqvHK0yXKt664"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

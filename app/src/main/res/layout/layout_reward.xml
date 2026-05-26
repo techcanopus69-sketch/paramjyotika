@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@android:color/transparent">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="05dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="120dp"
+                android:src="@drawable/reward"
+                android:id="@+id/img"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:id="@+id/ln"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Amount"
+                    android:textSize="15dp"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:fontFamily="serif"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="12dp"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:fontFamily="serif"
+                    android:id="@+id/get_amout_reward_layout"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@+id/img"
+                android:gravity="center"
+                android:layout_toLeftOf="@+id/ln"
+                android:layout_marginHorizontal="10dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Team"
+                    android:textSize="15dp"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:fontFamily="serif"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="12dp"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:fontFamily="serif"
+                    android:id="@+id/get_team_reward_layout"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Edit"
+                android:textSize="13dp"
+                android:textColor="@color/white"
+                android:textStyle="normal"
+                android:fontFamily="serif"
+                android:layout_alignParentRight="true"
+                android:layout_alignBottom="@+id/img"
+                android:background="@drawable/light_outline_bg"
+                android:paddingHorizontal="15dp"
+                android:paddingVertical="7dp"
+                android:backgroundTint="@color/maincolor"
+                android:id="@+id/edit_layout_reward"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="12dp"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:layout_toRightOf="@+id/img"
+                android:layout_alignBottom="@+id/img"
+                android:layout_marginLeft="10dp"
+                android:fontFamily="serif"
+                android:id="@+id/get_status_reward_layout"/>
+
+        </RelativeLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

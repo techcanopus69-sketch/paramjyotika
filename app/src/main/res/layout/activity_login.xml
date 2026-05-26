@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:fitsSystemWindows="true"
+    tools:context=".LoginActivity">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/loder_bg">
+
+
+
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+<!--    <ImageView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="300dp"-->
+<!--        android:src="@drawable/login_foot_bg"-->
+<!--        android:layout_gravity="bottom"/>-->
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/login_text">
+            <TextView
+                android:id="@+id/login_txt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="left"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="80dp"
+                android:layout_marginBottom="10dp"
+                android:letterSpacing="0.1"
+                android:text="Login"
+                android:textColor="@color/white"
+                android:textSize="30dp"/>
+
+            <TextView
+                android:id="@+id/textView2otp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/login_txt"
+                android:layout_marginHorizontal="20dp"
+                android:gravity="center"
+                android:text="Enter Mobile Number and login"
+                android:textColor="@color/white"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/login"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center">
+
+            <LinearLayout
+                android:id="@+id/third1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="25dp"
+                android:layout_marginTop="20dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:background="@drawable/outline_bg"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/countrytxt"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="+91 "
+                        android:textColor="@color/white"
+                        android:textSize="18dp"
+                        android:layout_marginHorizontal="10dp"
+                        android:textStyle="bold"/>
+
+                    <View
+                        android:layout_width="0.5dp"
+                        android:layout_height="50dp"
+                        android:background="@color/white"/>
+
+                    <EditText
+                        android:id="@+id/edit_mobile"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@android:color/transparent"
+                        android:cursorVisible="true"
+                        android:digits="1234567890"
+                        android:gravity="center_vertical|left"
+                        android:hint="Enter Mobile Number"
+                        android:imeOptions="actionDone"
+                        android:inputType="phone"
+                        android:lines="1"
+                        android:maxLength="10"
+                        android:singleLine="true"
+                        android:text=""
+                        android:paddingLeft="10dp"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/gray"
+                        android:textSize="18sp"/>
+
+                </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/send_btn"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="@drawable/send_otp"
+                        android:gravity="center"
+                        android:text="SEND OTP"
+                        android:textColor="@color/white"
+                        android:textSize="20dp"
+                        android:textStyle="bold"
+                        android:layout_below="@+id/fourth"
+                        android:layout_marginTop="35dp"/>
+
+            </LinearLayout>
+
+            <RelativeLayout
+                android:id="@+id/verify_otp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="25dp"
+                android:layout_marginTop="18dp"
+                android:layout_below="@+id/third1"
+                android:visibility="gone">
+
+                <com.chaos.view.PinView
+                    android:id="@+id/edt_otp"
+                    style="@style/PinWidget.PinView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="25dp"
+                    android:cursorVisible="true"
+                    android:inputType="number"
+                    android:itemBackground="@drawable/outline_bg"
+                    android:textColor="@color/white"
+                    android:textSize="18dp"
+                    android:textStyle="bold"
+                    android:visibility="visible"
+                    app:cursorWidth="1dp"
+                    app:itemCount="4"
+                    app:itemHeight="55dp"
+                    app:itemRadius="10dp"
+                    app:itemSpacing="5dp"
+                    app:itemWidth="55dp"
+                    app:viewType="rectangle"/>
+
+                <TextView
+                    android:id="@+id/verify_otp_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/send_otp"
+                    android:gravity="center"
+                    android:text="VERIFY OTP"
+                    android:textColor="@color/white"
+                    android:textSize="20dp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="35dp"
+                    android:layout_below="@+id/edt_otp"/>
+
+
+                <TextView
+                    android:id="@+id/resend_otp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Resend OTP"
+                    android:textSize="16dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_below="@+id/verify_otp_btn"
+                    android:textColor="@color/white"
+                    android:layout_marginLeft="28dp"
+                    android:layout_marginBottom="2dp"/>
+
+                <View
+                    android:id="@+id/view"
+                    android:layout_width="95dp"
+                    android:layout_height="0.5dp"
+                    android:background="@color/white"
+                    android:layout_marginBottom="20dp"
+                    android:layout_marginLeft="25dp"
+                    android:layout_below="@+id/resend_otp"/>
+
+
+                <TextView
+                    android:id="@+id/otp_timer"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="00"
+                    android:textSize="16dp"
+                    android:layout_below="@id/verify_otp_btn"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="28dp"
+                    android:layout_alignParentRight="true" />
+
+
+            </RelativeLayout>
+
+        </RelativeLayout>
+
+    </FrameLayout>
+
+
+    <TextView
+        android:id="@+id/signup_btn"
+        android:layout_width="120dp"
+        android:layout_height="30dp"
+        android:text="Signup"
+        android:background="@drawable/add_money_btn"
+        android:textSize="20dp"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="150dp"
+        android:layout_centerHorizontal="true"/>
+
+
+    <View
+        android:layout_width="60dp"
+        android:layout_height="0.5dp"
+        android:background="@color/black"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="198dp"
+        android:layout_centerHorizontal="true"/>
+
+    </RelativeLayout>
+
+</RelativeLayout>

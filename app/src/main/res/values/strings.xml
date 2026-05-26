@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Paramjyotika</string>
+    <string name="open">Open</string>
+    <string name="close">Close</string>
+
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="topup">You Can top-up as much as you like.</string>
+    <string name="rech_pack">Choose from the available recharge packs</string>
+
+    <string name="about_data"></string>
+
+</resources>

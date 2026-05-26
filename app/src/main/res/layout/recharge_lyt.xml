@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/most_popular_txt"
+        android:layout_width="80dp"
+        android:layout_height="25dp"
+        android:background="@drawable/recharge_bg"
+        android:layout_marginLeft="10dp"
+        android:text="Most Popular"
+        android:textSize="8dp"
+        android:layout_centerHorizontal="true"
+        android:textColor="@color/white"
+        android:gravity="center"/>
+
+    <RelativeLayout
+        android:id="@+id/recharge_rela"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginHorizontal="6dp"
+        android:background="@drawable/recharge_bg2"
+        android:gravity="center_vertical"
+        android:layout_below="@+id/most_popular_txt">
+
+
+        <TextView
+            android:id="@+id/rech_amt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:text="Rs 10"
+            android:textColor="@color/black"
+            android:textSize="20dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/gst_amt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/rech_amt"
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="3dp"
+            android:text="18% GST extra"
+            android:textColor="@color/black"
+            android:textSize="12dp"/>
+
+        <TextView
+            android:id="@+id/bonus_txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/gst_amt"
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="3dp"
+            android:text="Get 100% extra"
+            android:textColor="@color/red"
+            android:textSize="12dp" />
+
+    </RelativeLayout>
+
+</RelativeLayout>

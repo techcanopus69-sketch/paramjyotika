@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    tools:context=".Chat_Activity">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="53dp"
+        android:background="@color/maincolor"
+        android:id="@+id/toolbar">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/main_tool"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+        </androidx.appcompat.widget.Toolbar>
+
+        <ImageView
+            android:id="@+id/back_btn"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:padding="3dp"
+            android:src="@drawable/ic_back"
+            android:layout_marginLeft="15dp"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chat"
+            android:textColor="@color/white"
+            android:textSize="18dp"
+            android:layout_toRightOf="@+id/back_btn"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="10dp"/>
+
+        <ImageView
+            android:id="@+id/notify"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/bell"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:padding="9dp"
+            app:tint="@color/white"
+            android:layout_marginRight="15dp"/>
+
+    </RelativeLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+
+    
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Name"
+        android:textSize="16dp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_below="@+id/toolbar"
+        android:layout_marginTop="25dp"
+        android:layout_marginLeft="15dp"/>
+    
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/light_outline_bg"
+        android:layout_marginHorizontal="15dp"
+        android:layout_marginTop="5dp"
+        android:id="@+id/edit_name"
+        android:singleLine="true"
+        android:hint="Enter Name"
+        android:textColor="@color/black"
+        android:textColorHint="#757373"
+        android:textSize="16dp"
+        android:paddingHorizontal="10dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gender"
+        android:textSize="16dp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_below="@+id/toolbar"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="15dp"/>
+    
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:layout_marginHorizontal="15dp"
+        android:gravity="center"
+        android:layout_marginTop="5dp">
+
+        <LinearLayout
+            android:id="@+id/male_btns"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="@drawable/light_outline_bg"
+            android:layout_weight="1"
+            android:layout_marginRight="20dp"
+            android:gravity="center">
+
+
+        <TextView
+            android:id="@+id/male"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:text="Male"
+            android:gravity="center"
+            android:textColor="@color/black"
+            android:textSize="13dp"
+            android:layout_marginTop="3dp"
+            android:paddingHorizontal="10dp"
+       />
+        
+        <ImageView
+            android:id="@+id/male_img"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/male"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="3dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/female_btns"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="@drawable/light_outline_bg"
+            android:layout_weight="1"
+            android:layout_marginLeft="15dp"
+            android:gravity="center">
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:id="@+id/female"
+                android:singleLine="true"
+                android:text="Female"
+                android:gravity="center"
+                android:textColor="@color/black"
+                android:textSize="13dp"
+                android:paddingHorizontal="10dp"
+                />
+
+            <ImageView
+                android:id="@+id/female_img"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/female"
+                android:layout_marginTop="3dp"
+                android:layout_gravity="center_horizontal"/>
+
+        </LinearLayout>
+        
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginHorizontal="15dp"
+        android:gravity="center_vertical"
+        android:layout_marginTop="15dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Birth Date"
+                android:textSize="16dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:layout_below="@+id/toolbar"
+                android:layout_weight="1"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Birth Time"
+                android:textSize="16dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:layout_below="@+id/toolbar"
+                android:layout_marginLeft="15dp"
+                android:layout_weight="1"/>
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/light_outline_bg"
+                android:layout_marginRight="20dp"
+                android:layout_marginTop="5dp">
+
+            <TextView
+                android:id="@+id/edit_birth_date"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:singleLine="true"
+                android:hint="Enter Birth Date"
+                android:textColor="@color/black"
+                android:textSize="12dp"
+                android:paddingHorizontal="10dp"
+                android:textColorHint="#888787"
+                android:gravity="center_vertical"
+                android:layout_toLeftOf="@+id/cal_btn"/>
+
+                <ImageView
+                    android:id="@+id/cal_btn"
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:src="@drawable/clender_icon"
+                    android:padding="3dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="10dp"/>
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/light_outline_bg"
+                android:layout_marginLeft="15dp"
+                android:layout_marginTop="5dp">
+
+            <TextView
+                android:id="@+id/edit_birth_time"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:singleLine="true"
+                android:hint="Enter Birth Time"
+                android:textColor="@color/black"
+                android:textSize="12dp"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="10dp"
+                android:textColorHint="#888787"
+                />
+
+                <ImageView
+                    android:id="@+id/timer_btn"
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:src="@drawable/clender_icon"
+                    android:padding="3dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="10dp"/>
+
+            </RelativeLayout>
+
+        </LinearLayout>
+
+        </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Birth Location"
+        android:textSize="16dp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_below="@+id/toolbar"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="15dp"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/light_outline_bg"
+        android:layout_marginHorizontal="15dp"
+        android:layout_marginTop="5dp"
+        android:id="@+id/edit_birth_location"
+        android:singleLine="true"
+        android:hint="Enter Birth Location"
+        android:textColor="@color/black"
+        android:textColorHint="#757373"
+        android:textSize="16dp"
+        android:paddingHorizontal="10dp"/>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mobile No."
+        android:textSize="16dp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_below="@+id/toolbar"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="15dp"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/light_outline_bg"
+        android:layout_marginHorizontal="15dp"
+        android:layout_marginTop="5dp"
+        android:id="@+id/edit_number"
+        android:singleLine="true"
+        android:hint="Enter Mobile Number"
+        android:textColor="@color/black"
+        android:textColorHint="#757373"
+        android:textSize="16dp"
+        android:maxLength="10"
+        android:paddingHorizontal="10dp"/>
+
+
+    <TextView
+        android:id="@+id/submit_btn"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/send_otp"
+        android:layout_marginHorizontal="15dp"
+        android:layout_marginTop="50dp"
+        android:text="Submit"
+        android:textAllCaps="true"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:textSize="18dp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"/>
+
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

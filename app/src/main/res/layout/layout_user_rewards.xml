@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@android:color/transparent"
+    android:layout_height="wrap_content">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/white"
+        app:cardElevation="2.5dp"
+        app:cardCornerRadius="10dp"
+        android:layout_margin="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Referral Program"
+                    android:textSize="15dp"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:fontFamily="serif"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Active a plan to start earning per user your referral!"
+                android:textSize="12dp"
+                android:textColor="#454444"
+                android:textStyle="normal"
+                android:fontFamily="serif"/>
+
+
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Choose your referral plan"
+                    android:textSize="15dp"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:layout_marginTop="15dp"
+                    android:fontFamily="serif"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="2000"
+                    android:textSize="15dp"
+                    android:layout_marginTop="20dp"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:fontFamily="serif"
+                    android:id="@+id/get_team_reward_layout_user"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="12dp"
+                android:textColor="#454444"
+                android:textStyle="normal"
+                android:fontFamily="serif"
+                android:id="@+id/get_amout_reward_layout_user"/>
+
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="13dp"
+                android:textColor="@color/white"
+                android:textStyle="normal"
+                android:fontFamily="serif"
+                android:layout_alignParentRight="true"
+                android:background="@drawable/light_outline_bg"
+                android:paddingHorizontal="15dp"
+                android:paddingVertical="7dp"
+                android:backgroundTint="@color/maincolor"
+                android:id="@+id/edit_layout_reward_user"/>
+
+            </RelativeLayout>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/home"
+        android:title="Home"
+        android:icon="@drawable/ic_home_white"/>
+
+    <item android:id="@+id/services"
+        android:title="Services"
+        android:icon="@drawable/service_icon"/>
+
+
+    <item android:id="@+id/wallet"
+        android:title="Wallet"
+        android:icon="@drawable/wallet2"/>
+
+
+    <item android:id="@+id/user"
+        android:title="User"
+        android:icon="@drawable/user_icon"/>
+
+
+</menu>

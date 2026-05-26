@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="5dp"
+        app:cardBackgroundColor="@color/white"
+        android:layout_margin="10dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/light_outline_bg">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Name"
+                android:textSize="18dp"
+                android:textColor="@color/black"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="10dp"
+                android:id="@+id/name"
+                android:fontFamily="sans-serif-medium"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gender"
+                android:textSize="15dp"
+                android:textColor="@color/new_grey"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="5dp"
+                android:id="@+id/gender"
+                android:layout_below="@id/name"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Location"
+                android:textSize="15dp"
+                android:textColor="@color/new_grey"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="5dp"
+                android:id="@+id/location"
+                android:layout_alignParentRight="true"
+                android:layout_below="@id/name"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="dob"
+                android:textSize="15dp"
+                android:textColor="@color/new_grey"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="5dp"
+                android:id="@+id/d_o_b"
+                android:layout_below="@id/gender"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Birth Timer"
+                android:textSize="15dp"
+                android:textColor="@color/new_grey"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="5dp"
+                android:id="@+id/birth_time"
+                android:layout_alignParentRight="true"
+                android:layout_below="@id/location"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="dob"
+                android:textSize="15dp"
+                android:textColor="@color/new_grey"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="5dp"
+                android:id="@+id/mobile"
+                android:layout_below="@id/d_o_b"
+                android:layout_marginBottom="10dp"/>
+
+
+        </RelativeLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

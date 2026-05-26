@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/white">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Please Rate"
+                android:textSize="24sp"
+                android:textColor="@color/black"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginVertical="10dp"/>
+
+            <RatingBar
+                android:id="@+id/add_rating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:progressTint="@color/maincolor"
+                android:stepSize="1"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Name"
+                android:layout_marginLeft="20dp"
+                android:textColor="@color/black"
+                android:textSize="16sp"/>
+
+            <EditText
+                android:id="@+id/edit_name"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"
+                android:layout_marginHorizontal="18dp"
+                android:background="@drawable/bl_outline_bg"
+                android:layout_marginTop="5dp"
+                android:hint="Write your name..."
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingHorizontal="10dp"
+                android:singleLine="true"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Review"
+                android:layout_marginLeft="20dp"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                android:layout_marginTop="15dp"/>
+
+            <EditText
+                android:id="@+id/edit_review"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:layout_marginHorizontal="18dp"
+                android:background="@drawable/bl_outline_bg"
+                android:layout_marginTop="5dp"
+                android:hint="Write reviews..."
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingHorizontal="10dp"
+                android:gravity="top"
+                android:paddingTop="10dp"
+                android:imeOptions="actionDone"/>
+
+            <TextView
+                android:id="@+id/sub_review"
+                android:layout_width="120dp"
+                android:layout_height="40dp"
+                app:cornerRadius="5dp"
+                android:text="Submit"
+                android:textSize="16dp"
+                android:gravity="center"
+                android:background="@drawable/review_btn"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginVertical="20dp"
+                android:textColor="@color/white"/>
+
+        </LinearLayout>
+
+
+</RelativeLayout>

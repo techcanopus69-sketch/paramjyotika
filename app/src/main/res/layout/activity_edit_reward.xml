@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="@color/black"
+    tools:context=".EditRewardActivity">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:id="@+id/rltvedit_reward"
+            android:layout_height="match_parent">
+
+            <RelativeLayout
+                android:id="@+id/real_tool"
+                android:layout_width="match_parent"
+                android:layout_height="53dp"
+                android:background="@color/maincolor">
+
+                <ImageView
+                    android:id="@+id/back_btn"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/ic_back"
+                    app:tint="@color/white"
+                    android:layout_centerVertical="true"
+                    android:padding="3dp"
+                    android:layout_marginHorizontal="10dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"/>
+
+                <TextView
+                    android:id="@+id/cate_nameedit_reward"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_toRightOf="@id/back_btn"
+                    android:text=""
+                    android:textSize="16dp"
+                    android:textColor="@color/white"
+                    android:gravity="center_vertical"/>
+
+
+            </RelativeLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="15dp"
+                android:textSize="15dp"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:fontFamily="serif"
+                android:text="Team"
+                android:layout_below="@+id/real_tool"
+                android:id="@+id/text1"/>
+
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text1"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/light_outline_bg"
+                android:padding="12dp"
+                android:textSize="13dp"
+                android:hint="Type here..."
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:inputType="number"
+                android:fontFamily="serif"
+                android:id="@+id/get_details_bonusedit_reward"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="15dp"
+                android:textSize="15dp"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:fontFamily="serif"
+                android:text="Bonus"
+                android:layout_below="@+id/get_details_bonusedit_reward"
+                android:id="@+id/text2"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/text2"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/light_outline_bg"
+                android:padding="12dp"
+                android:textSize="13dp"
+                android:hint="Amount"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:inputType="number"
+                android:fontFamily="serif"
+                android:id="@+id/get_amount_bonusedit_reward"/>
+
+            <RadioGroup
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/get_amount_bonusedit_reward"
+                android:layout_marginTop="15dp"
+                android:id="@+id/radio_groupedit_reward"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="10dp">
+
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Active"
+                    android:textStyle="normal"
+                    android:paddingLeft="15dp"
+                    android:textColor="@color/black"
+                    android:textSize="15dp"
+                    android:fontFamily="serif"
+                    android:id="@+id/activeStatusedit_reward"/>
+
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Inactive"
+                    android:textStyle="normal"
+                    android:layout_marginLeft="25dp"
+                    android:paddingLeft="15dp"
+                    android:textColor="@color/black"
+                    android:textSize="15dp"
+                    android:fontFamily="serif"
+                    android:id="@+id/InActiveStatusedit_reward"/>
+
+            </RadioGroup>
+
+
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Submit"
+                android:textSize="15dp"
+                android:textColor="@color/white"
+                android:textStyle="normal"
+                android:fontFamily="serif"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginVertical="25dp"
+                android:background="@drawable/light_outline_bg"
+                android:backgroundTint="@color/maincolor"
+                android:layout_alignParentBottom="true"
+                android:gravity="center"
+                android:padding="12dp"
+                android:id="@+id/submit_btn_edit_reward"/>
+
+        </RelativeLayout>
+
+        <ProgressBar
+            android:id="@+id/progress_bar_edit_reward"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:layout_centerInParent="true"
+            android:indeterminateTint="@color/maincolor" />
+
+    </RelativeLayout>
+
+</RelativeLayout>

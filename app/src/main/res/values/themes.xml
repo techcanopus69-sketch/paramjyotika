@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Paramjyotika" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/black</item>
+        <!-- Customize your light theme here. -->
+         <item name="colorPrimary">@color/maincolor</item>
+        <item name="android:windowFullscreen">false</item>
+
+    </style>
+
+    <style name="Theme.Paramjyotika" parent="Base.Theme.Paramjyotika"/>
+    <style name="MyDatePickerDialogTheme" parent="ThemeOverlay.MaterialComponents.Dialog">
+        <item name="colorAccent">@color/maincolor</item>
+    </style>
+
+    <style name="Custom_Edit_Text" parent="Widget.AppCompat.EditText">
+        <item name="colorAccent">@color/white</item>
+    </style>
+
+    <style name="MyTimePickerDialogTheme" parent="ThemeOverlay.MaterialComponents.Dialog">
+        <item name="colorAccent">@color/maincolor</item>
+    </style>
+
+
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="Home"
+        android:id="@+id/home"
+        android:icon="@drawable/item_home"/>
+
+    <item android:title="My Account"
+        android:id="@+id/my_account"
+        android:icon="@drawable/user"/>
+
+    <item android:title="My Wallet"
+        android:id="@+id/my_wallet"
+        android:icon="@drawable/my_wallet"/>
+
+    <item android:title="Astro Profile"
+        android:id="@+id/as_profile"
+        android:icon="@drawable/user"/>
+
+    <item android:title="Notification"
+        android:id="@+id/notify"
+        android:icon="@drawable/nofication"/>
+
+    <item android:title="Log out"
+        android:id="@+id/logout"
+        android:icon="@drawable/logout"/>
+
+</menu>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <RelativeLayout
+        android:id="@+id/userRela"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bottom_corner_bg"
+        android:backgroundTint="@color/maincolor"
+        android:fitsSystemWindows="true"
+        android:gravity="center_vertical">
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/user_img"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="15dp"
+            android:layout_marginBottom="20dp"
+            android:src="@drawable/boy"
+            app:civ_border_color="@color/maincolor"
+            app:civ_border_width="2dp"/>
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@id/user_img"
+            android:layout_alignBottom="@id/user_img"
+            android:layout_toRightOf="@id/user_img"
+            android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/hello"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hello,"
+            android:textSize="18dp"
+            android:textColor="@color/black"/>
+
+        <TextView
+            android:id="@+id/user_names"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="User"
+            android:textSize="18dp"
+            android:textColor="@color/white"
+            android:layout_marginTop="3dp"
+            android:layout_below="@+id/hello"
+            android:layout_marginRight="10dp"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:textStyle="bold"
+            />
+        </RelativeLayout>
+
+
+
+
+        <!--        <TextView-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:text="User@email.com"-->
+<!--            android:layout_toRightOf="@id/user_img"-->
+<!--            android:textSize="16dp"-->
+<!--            android:textColor="@color/black"-->
+<!--            android:layout_marginTop="2dp"-->
+<!--            android:layout_below="@+id/user_names"/>-->
+
+    </RelativeLayout>
+
+</RelativeLayout>
